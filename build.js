@@ -247,7 +247,10 @@ function construir({ inline }) {
    css/, js/ e img/ ya viven en su lugar final: no se transforman, solo se
    referencian desde index.html. Lo unico que se genera es lo siguiente: */
 fs.writeFileSync(path.join(ROOT, 'index.html'), construir({ inline: false }));
-fs.writeFileSync(path.join(ROOT, 'embutidos-ventura.html'), construir({ inline: true }));
+// El archivo unico es solo para previsualizar/enviar por correo: no hace falta en el hosting.
+if (!process.env.VERCEL) {
+  fs.writeFileSync(path.join(ROOT, 'embutidos-ventura.html'), construir({ inline: true }));
+}
 
 const dominio = negocio.negocio.dominio;
 fs.writeFileSync(path.join(ROOT, 'robots.txt'),
@@ -268,7 +271,9 @@ console.log('  js/app.js           ' + kb(sz(path.join(ROOT, 'js/app.js'))));
 console.log('  img/ (' + imgFiles.length + ' archivo' + (imgFiles.length === 1 ? '' : 's') + ')       ' + kb(imgTotal));
 console.log('  robots.txt + sitemap.xml');
 console.log('  TOTAL               ' + kb(sz(path.join(ROOT, 'index.html')) + sz(path.join(ROOT, 'css/styles.css')) + sz(path.join(ROOT, 'js/app.js')) + imgTotal));
-console.log('\n  embutidos-ventura.html  ' + kb(sz(path.join(ROOT, 'embutidos-ventura.html'))) + '  (un solo archivo, para previsualizar o enviar por correo — no subir al hosting)');
+if (!process.env.VERCEL) {
+  console.log('\n  embutidos-ventura.html  ' + kb(sz(path.join(ROOT, 'embutidos-ventura.html'))) + '  (un solo archivo, para previsualizar o enviar por correo — no subir al hosting)');
+}
 
 if (negocio.whatsapp.numero === '51999999999') {
   console.log('\n  AVISO: el numero de WhatsApp sigue siendo el de ejemplo.');
