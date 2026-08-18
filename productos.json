@@ -1,0 +1,150 @@
+{
+  "_INSTRUCCIONES": "EDITA AQUI TU CATALOGO. Para cambiar un precio solo cambia el numero. Para anadir un producto, copia un bloque completo y cambia el id (debe ser unico). 'cat' debe coincidir con una categoria de negocio.json. 'img' es el nombre del archivo en img/ sin extension.",
+
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Jamón Inglés",
+      "cat": "jamones",
+      "img": "jamones",
+      "precio": 18.90,
+      "unidad": "500 g",
+      "resumen": "Jamón cocido clásico, ideal para sándwiches.",
+      "descripcion": "Jamón cocido elaborado con carne de cerdo seleccionada, curado y cocido lentamente para lograr una textura suave y un sabor delicado. Ideal para sándwiches, piqueos o tabla de fiambres.",
+      "preparacion": "Listo para consumir. Sírvelo frío en láminas para sándwiches y ensaladas, o dale un golpe de sartén si lo prefieres tibio.",
+      "rendimiento": "Rinde aproximadamente 4 a 6 porciones para sándwiches, según el grosor del corte."
+    },
+    {
+      "id": 2,
+      "nombre": "Chorizo Parrillero",
+      "cat": "chorizos",
+      "img": "chorizos",
+      "precio": 15.50,
+      "unidad": "500 g",
+      "resumen": "Sazonado para llevar directo a la parrilla.",
+      "descripcion": "Sazonado con nuestra receta propia y listo para llevar directo a la parrilla o sartén. Perfecto para parrilladas, piqueos o el desayuno de fin de semana.",
+      "preparacion": "Cocinar a fuego medio en sartén o parrilla durante 10 a 15 minutos, volteando ocasionalmente, hasta que esté dorado por fuera y bien cocido por dentro.",
+      "rendimiento": "Rinde aproximadamente 4 a 5 porciones, según el acompañamiento."
+    },
+    {
+      "id": 3,
+      "nombre": "Salchicha Huachana",
+      "cat": "chorizos",
+      "img": "salchicha-huachana",
+      "precio": 12.90,
+      "unidad": "500 g",
+      "resumen": "Receta tradicional, sabor ahumado suave.",
+      "descripcion": "Elaborada con la receta tradicional huachana, con su característico color y sabor ahumado suave. Ideal para desayunos, tortillas y piqueos.",
+      "preparacion": "Retira la tripa si lo prefieres, desmenuza y sofríe a fuego medio de 8 a 10 minutos hasta que esté bien cocida.",
+      "rendimiento": "Rinde aproximadamente 4 a 5 porciones."
+    },
+    {
+      "id": 4,
+      "nombre": "Jamonada Clásica",
+      "cat": "jamonadas",
+      "img": "jamonadas",
+      "precio": 11.90,
+      "unidad": "500 g",
+      "resumen": "La favorita de la casa, perfecta para el día a día.",
+      "descripcion": "Nuestra receta clásica de siempre: suave, jugosa y con el sabor de casa. Ideal para el lonche diario, loncheras escolares o sándwiches rápidos.",
+      "preparacion": "Listo para consumir. Córtala en láminas finas y sírvela fría, o dórala unos minutos en sartén.",
+      "rendimiento": "Rinde aproximadamente 5 a 7 porciones para sándwiches."
+    },
+    {
+      "id": 5,
+      "nombre": "Tocino Ahumado",
+      "cat": "ahumados",
+      "img": "ahumados",
+      "precio": 16.90,
+      "unidad": "400 g",
+      "resumen": "Ahumado lento para un sabor intenso.",
+      "descripcion": "Pasa por un proceso de ahumado lento que le da su característico aroma y sabor intenso. Perfecto para desayunos, pastas y sándwiches gourmet.",
+      "preparacion": "Fríe en sartén a fuego medio de 3 a 5 minutos por lado, sin aceite adicional, hasta lograr el punto crocante que prefieras.",
+      "rendimiento": "Rinde aproximadamente 4 a 6 porciones."
+    },
+    {
+      "id": 6,
+      "nombre": "Hot Dog Premium",
+      "cat": "chorizos",
+      "img": "chorizos",
+      "precio": 13.90,
+      "unidad": "500 g",
+      "resumen": "Textura suave, ideal para toda la familia.",
+      "descripcion": "De textura suave y sabor equilibrado, elaborado con carne seleccionada. El favorito de los más pequeños de la casa.",
+      "preparacion": "Calentar en agua caliente (sin hervir) por 5 minutos, o dorar en sartén o parrilla por 3 a 4 minutos.",
+      "rendimiento": "Rinde aproximadamente 5 a 6 porciones."
+    },
+    {
+      "id": 7,
+      "nombre": "Salame Español",
+      "cat": "especiales",
+      "img": "especiales",
+      "precio": 22.90,
+      "unidad": "400 g",
+      "resumen": "Curado al estilo tradicional español.",
+      "descripcion": "Parte de nuestra línea de curados especiales, con tiempos de curado más largos para lograr un sabor más intenso. Ideal para tablas de piqueo y aperitivos.",
+      "preparacion": "Listo para consumir, cortado en láminas finas. Ideal para tablas con quesos, aceitunas y pan artesanal.",
+      "rendimiento": "Rinde aproximadamente 6 a 8 porciones como piqueo."
+    },
+    {
+      "id": 8,
+      "nombre": "Longaniza Criolla",
+      "cat": "especiales",
+      "img": "especiales",
+      "precio": 17.50,
+      "unidad": "500 g",
+      "resumen": "Con el toque criollo de siempre.",
+      "descripcion": "Con el sazón criollo de siempre, aliñada con especias peruanas. Ideal para parrillas, guisos y desayunos contundentes.",
+      "preparacion": "Cocinar a fuego medio en sartén o parrilla de 12 a 15 minutos, volteando hasta dorar de manera pareja.",
+      "rendimiento": "Rinde aproximadamente 4 a 5 porciones."
+    },
+    {
+      "id": 9,
+      "nombre": "Jamón del País",
+      "cat": "jamones",
+      "img": "jamones",
+      "precio": 14.90,
+      "unidad": "500 g",
+      "resumen": "Presentación económica y rendidora.",
+      "descripcion": "Nuestra opción más rendidora, con el mismo cuidado en la elaboración. Pensada para familias grandes y para el consumo diario.",
+      "preparacion": "Listo para consumir. Córtalo en láminas y sírvelo frío, o caliéntalo brevemente en sartén.",
+      "rendimiento": "Rinde aproximadamente 5 a 7 porciones para sándwiches."
+    },
+    {
+      "id": 10,
+      "nombre": "Pechuga de Pavo Ahumada",
+      "cat": "ahumados",
+      "img": "ahumados",
+      "precio": 19.90,
+      "unidad": "400 g",
+      "resumen": "Baja en grasa, alta en sabor.",
+      "descripcion": "Pechuga de pavo ahumada lentamente, más baja en grasa que los embutidos tradicionales pero con todo el sabor del ahumado. Ideal para quienes cuidan su alimentación.",
+      "preparacion": "Listo para consumir en frío, cortado en láminas finas. También puedes darle un toque de plancha por 2 a 3 minutos.",
+      "rendimiento": "Rinde aproximadamente 4 a 6 porciones."
+    },
+    {
+      "id": 11,
+      "nombre": "Jamonada Especial",
+      "cat": "jamonadas",
+      "img": "jamonadas",
+      "precio": 13.90,
+      "unidad": "500 g",
+      "resumen": "Receta mejorada con más carne selecta.",
+      "descripcion": "Versión mejorada de nuestra jamonada clásica, con mayor proporción de carne selecta y un sabor más definido.",
+      "preparacion": "Listo para consumir. Córtala en láminas y sírvela fría o ligeramente dorada en sartén.",
+      "rendimiento": "Rinde aproximadamente 5 a 7 porciones para sándwiches."
+    },
+    {
+      "id": 12,
+      "nombre": "Chorizo Español",
+      "cat": "especiales",
+      "img": "especiales",
+      "precio": 21.90,
+      "unidad": "400 g",
+      "resumen": "Curado, con pimentón español.",
+      "descripcion": "Curado al estilo español, aromatizado con pimentón. Se puede consumir en frío como piqueo o usarse para dar sabor a guisos y arroces.",
+      "preparacion": "Listo para consumir en láminas finas. Para guisos, córtalo en rodajas y sofríe 2 a 3 minutos antes de añadir el resto de ingredientes.",
+      "rendimiento": "Rinde aproximadamente 6 a 8 porciones como piqueo."
+    }
+  ]
+}

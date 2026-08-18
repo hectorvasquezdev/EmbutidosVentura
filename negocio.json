@@ -1,0 +1,46 @@
+{
+  "_INSTRUCCIONES": "EDITA ESTE ARCHIVO PARA CAMBIAR LOS DATOS DE TU NEGOCIO. No hace falta tocar código. Los campos marcados con PENDIENTE son obligatorios antes de publicar.",
+
+  "whatsapp": {
+    "numero": "51965141021",
+    "numeroVisible": "+51 965 141 021"
+  },
+
+  "negocio": {
+    "nombre": "Embutidos Ventura",
+    "lema": "Sabor tradicional desde 1988",
+    "fundacion": "1988",
+    "_PENDIENTE_direccion": "Reemplaza por tu direccion real",
+    "direccion": "Av. Ejemplo 123",
+    "ciudad": "Lima",
+    "pais": "PE",
+    "telefono": "+51 965 141 021",
+    "horario": "Lunes a sábado, 8:00am – 6:00pm",
+    "horarioCorto": "Lun a Sáb: 8:00am – 6:00pm",
+    "dominio": "https://embutidosventura.pe"
+  },
+
+  "redes": {
+    "_NOTA": "Deja en null las redes que no tengas. Los iconos solo aparecen si hay URL real.",
+    "facebook": null,
+    "instagram": null,
+    "tiktok": null
+  },
+
+  "envios": {
+    "_NOTA": "Esta informacion aparece en la seccion de preguntas frecuentes. Ajustala a tu realidad.",
+    "cobertura": "Lima Metropolitana",
+    "costoEnvio": "Se coordina por WhatsApp según el distrito",
+    "pedidoMinimo": "S/ 50",
+    "tiempoEntrega": "24 a 48 horas",
+    "metodosPago": "Yape, Plin, transferencia bancaria y efectivo contra entrega"
+  },
+
+  "categorias": {
+    "jamones": "Jamones",
+    "chorizos": "Chorizos y salchichas",
+    "jamonadas": "Jamonadas",
+    "ahumados": "Ahumados",
+    "especiales": "Especiales"
+  }
+}

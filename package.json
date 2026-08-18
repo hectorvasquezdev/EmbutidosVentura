@@ -1,0 +1,10 @@
+{
+  "name": "embutidos-ventura",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Sitio web de Embutidos Ventura. node build.js regenera index.html a partir de negocio.json y productos.json.",
+  "scripts": {
+    "build": "node build.js",
+    "dev": "node dev-server.js"
+  }
+}

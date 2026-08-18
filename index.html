@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Embutidos Ventura | Embutidos artesanales en Lima desde 1988</title>
+<meta name="description" content="Jamones, chorizos, jamonadas y ahumados artesanales elaborados en Lima desde 1988 con recetas propias. Arma tu pedido y coordina la entrega por WhatsApp.">
+<link rel="canonical" href="https://embutidosventura.pe/">
+<meta name="theme-color" content="#c1272d">
+<meta name="robots" content="index, follow, max-image-preview:large">
+
+<!-- Open Graph: controla como se ve el enlace al compartirlo por WhatsApp -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_PE">
+<meta property="og:site_name" content="Embutidos Ventura">
+<meta property="og:title" content="Embutidos Ventura | Embutidos artesanales en Lima desde 1988">
+<meta property="og:description" content="Jamones, chorizos, jamonadas y ahumados artesanales con recetas propias. Pide por WhatsApp.">
+<meta property="og:url" content="https://embutidosventura.pe/">
+<meta property="og:image" content="https://embutidosventura.pe/img/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Embutidos Ventura, embutidos artesanales desde 1988">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Embutidos Ventura | Embutidos artesanales en Lima desde 1988">
+<meta name="twitter:description" content="Jamones, chorizos, jamonadas y ahumados artesanales con recetas propias. Pide por WhatsApp.">
+<meta name="twitter:image" content="https://embutidosventura.pe/img/og-cover.jpg">
+
+<link rel="icon" href="img/logo.webp" type="image/webp">
+<link rel="apple-touch-icon" href="img/logo.webp">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="img/principal.webp" fetchpriority="high">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Playfair+Display:wght@700&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Saltar al contenido principal</a>
+<div class="progress-bar" id="progressBar" aria-hidden="true"></div>
+
+<div class="announce-bar" id="announceBar">
+  <div class="container announce-inner">
+    <span>Arma tu pedido aquí y coordina la entrega directo por WhatsApp</span>
+    <button type="button" class="announce-close" onclick="closeAnnounce()" aria-label="Cerrar aviso">&times;</button>
+  </div>
+</div>
+
+<header>
+  <div class="container navwrap">
+    <a href="#inicio" class="brand">
+      <img src="img/logo.webp" alt="" width="52" height="52" fetchpriority="high">
+      <span class="brand-text">
+        <strong>Embutidos Ventura</strong>
+        <small>Desde 1988</small>
+      </span>
+    </a>
+
+    <div class="header-search">
+      <label for="searchInput" class="sr-only">Buscar productos del catálogo</label>
+      <input type="search" id="searchInput" placeholder="¿Qué embutido buscas hoy?" autocomplete="off">
+      <svg class="search-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+    </div>
+
+    <div class="nav-actions">
+      <button type="button" class="icon-btn" onclick="openCart()" aria-label="Ver mi pedido" aria-haspopup="dialog">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        <span class="badge" id="navCartBadge" hidden>0</span>
+      </button>
+      <a class="btn btn-whatsapp btn-sm" data-wsp href="#" target="_blank" rel="noopener">
+        <svg viewBox="0 0 32 32" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M16.04 3C9.37 3 3.98 8.39 3.98 15.06c0 2.24.6 4.36 1.7 6.19L3 29l7.94-2.6a12 12 0 0 0 5.1 1.13h.01c6.66 0 12.06-5.4 12.06-12.06C28.11 8.39 22.71 3 16.04 3zm0 21.94a9.9 9.9 0 0 1-5.05-1.39l-.36-.21-4.71 1.55 1.55-4.59-.24-.38a9.86 9.86 0 0 1-1.5-5.26c0-5.47 4.45-9.92 9.93-9.92 5.47 0 9.92 4.45 9.92 9.92s-4.45 9.28-9.54 9.28zm5.44-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.65-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.87 1.22 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/></svg> Escríbenos
+      </a>
+      <button type="button" class="menu-toggle" onclick="toggleMobileNav(this)" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileNav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <nav id="mobileNav" data-open="false" aria-label="Menú móvil">
+    <div class="header-search">
+      <label for="searchInputMobile" class="sr-only">Buscar productos del catálogo</label>
+      <input type="search" id="searchInputMobile" placeholder="¿Qué embutido buscas hoy?" autocomplete="off">
+      <svg class="search-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+    </div>
+    <a href="#inicio">Inicio</a>
+    <a href="#productos">Productos</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#faq">Preguntas frecuentes</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <nav class="catnav" aria-label="Categorías de productos">
+    <div class="container catnav-inner" id="catNav">
+      <button type="button" class="catnav-btn" data-cat="todos" aria-current="true">Todo</button>
+      <button type="button" class="catnav-btn" data-cat="jamones" aria-current="false">Jamones</button>
+      <button type="button" class="catnav-btn" data-cat="chorizos" aria-current="false">Chorizos y salchichas</button>
+      <button type="button" class="catnav-btn" data-cat="jamonadas" aria-current="false">Jamonadas</button>
+      <button type="button" class="catnav-btn" data-cat="ahumados" aria-current="false">Ahumados</button>
+      <button type="button" class="catnav-btn" data-cat="especiales" aria-current="false">Especiales</button>
+      <span class="catnav-sep" aria-hidden="true"></span>
+      <a href="#nosotros" class="catnav-link">Nosotros</a>
+      <a href="#contacto" class="catnav-link">Contacto</a>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+
+<section class="hero" id="inicio">
+  <div class="container hero-grid">
+    <div>
+      <p class="hero-eyebrow">Embutidos artesanales · Lima, Perú</p>
+      <h1>Sabor tradicional desde 1988</h1>
+      <p class="lead">En Embutidos Ventura elaboramos jamones, chorizos, salchichas y jamonadas con recetas de siempre e ingredientes seleccionados. Pide tus productos y coordina la entrega directo por WhatsApp.</p>
+      <div class="hero-actions">
+        <a href="#productos" class="btn btn-primary">Ver productos</a>
+        <a class="btn btn-outline" data-wsp href="#" target="_blank" rel="noopener">Comprar por WhatsApp</a>
+      </div>
+    </div>
+    <div class="hero-photo-panel">
+      <span class="hero-badge-logo"><img src="img/logo.webp" alt="" width="64" height="64"></span>
+      <img class="hero-product-img" src="img/principal.webp" alt="Embutidos artesanales elaborados por Embutidos Ventura en Lima" width="700" height="520" fetchpriority="high" decoding="async">
+      <p class="hero-photo-caption">Elaborado en Lima · Recetas propias desde 1988</p>
+    </div>
+  </div>
+</section>
+
+<div class="trust">
+  <div class="container">
+    <div class="trust-item">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg></span>
+      <span><strong>Calidad artesanal</strong><span>Recetas propias desde 1988</span></span>
+    </div>
+    <div class="trust-item">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span>
+      <span><strong>Ingredientes seleccionados</strong><span>Insumos frescos y de confianza</span></span>
+    </div>
+    <div class="trust-item">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="3" width="15" height="13"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></span>
+      <span><strong>Entrega coordinada</strong><span>Pide y coordina por WhatsApp</span></span>
+    </div>
+    <div class="trust-item">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+      <span><strong>Más de 35 años</strong><span>De experiencia en el rubro</span></span>
+    </div>
+  </div>
+</div>
+
+<section class="section" id="productos" aria-labelledby="productosTitle">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="kicker">Nuestro catálogo</p>
+      <h2 id="productosTitle">Productos</h2>
+      <p>Elaboración artesanal, presentaciones para el día a día y para compartir.</p>
+    </div>
+    <div class="grid" id="productGrid">
+      <article class="card" data-id="1" data-cat="jamones">
+        <button type="button" class="card-media" onclick="openProductModal(1)" aria-label="Ver ficha de Jamón Inglés">
+          <span class="pkg-seal" aria-hidden="true">100%<br>ARTESANAL</span>
+          <span class="pkg-top"><span class="mini-logo"><span class="dot"></span>Ventura</span><span>Desde 1988</span></span>
+          <span class="pkg-photo-wrap"><img class="pkg-photo" src="img/jamones.webp" alt="Jamón Inglés artesanal de Embutidos Ventura, presentación de 500 g" width="700" height="520" loading="lazy" decoding="async"></span>
+          <span class="pkg-band">Jamón Inglés</span>
+        </button>
+        <div class="card-body">
+          <p class="card-cat">Jamones</p>
+          <h3><button type="button" onclick="openProductModal(1)">Jamón Inglés</button></h3>
+          <p class="card-desc">Jamón cocido clásico, ideal para sándwiches.</p>
+          <p class="price">S/ 18.90 <small>/ 500 g</small></p>
+          <div class="qty-row">
+            <div class="qty-control">
+              <button type="button" onclick="changeQty(1,-1)" aria-label="Reducir cantidad de Jamón Inglés">&minus;</button>
+              <span class="qty-val" id="qty-1">0</span>
+              <button type="button" onclick="changeQty(1,1)" aria-label="Aumentar cantidad de Jamón Inglés">+</button>
+            </div>
+            <button type="button" class="btn btn-primary btn-sm add-btn" id="addbtn-1" onclick="addToCart(1)">Agregar</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-id="2" data-cat="chorizos">
+        <button type="button" class="card-media" onclick="openProductModal(2)" aria-label="Ver ficha de Chorizo Parrillero">
+          <span class="pkg-seal" aria-hidden="true">100%<br>ARTESANAL</span>
+          <span class="pkg-top"><span class="mini-logo"><span class="dot"></span>Ventura</span><span>Desde 1988</span></span>
+          <span class="pkg-photo-wrap"><img class="pkg-photo" src="img/chorizos.webp" alt="Chorizo Parrillero artesanal de Embutidos Ventura, presentación de 500 g" width="700" height="520" loading="lazy" decoding="async"></span>
+          <span class="pkg-band">Chorizo Parrillero</span>
+        </button>
+        <div class="card-body">
+          <p class="card-cat">Chorizos y salchichas</p>
+          <h3><button type="button" onclick="openProductModal(2)">Chorizo Parrillero</button></h3>
+          <p class="card-desc">Sazonado para llevar directo a la parrilla.</p>
+          <p class="price">S/ 15.50 <small>/ 500 g</small></p>
+          <div class="qty-row">
+            <div class="qty-control">
+              <button type="button" onclick="changeQty(2,-1)" aria-label="Reducir cantidad de Chorizo Parrillero">&minus;</button>
+              <span class="qty-val" id="qty-2">0</span>
+              <button type="button" onclick="changeQty(2,1)" aria-label="Aumentar cantidad de Chorizo Parrillero">+</button>
+            </div>
+            <button type="button" class="btn btn-primary btn-sm add-btn" id="addbtn-2" onclick="addToCart(2)">Agregar</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-id="3" data-cat="chorizos">
+        <button type="button" class="card-media" onclick="openProductModal(3)" aria-label="Ver ficha de Salchicha Huachana">
+          <span class="pkg-seal" aria-hidden="true">100%<br>ARTESANAL</span>
+          <span class="pkg-top"><span class="mini-logo"><span class="dot"></span>Ventura</span><span>Desde 1988</span></span>
+          <span class="pkg-photo-wrap"><img class="pkg-photo" src="img/salchicha-huachana.webp" alt="Salchicha Huachana artesanal de Embutidos Ventura, presentación de 500 g" width="700" height="520" loading="lazy" decoding="async"></span>
+          <span class="pkg-band">Salchicha Huachana</span>
+        </button>
+        <div class="card-body">
+          <p class="card-cat">Chorizos y salchichas</p>
+          <h3><button type="button" onclick="openProductModal(3)">Salchicha Huachana</button></h3>
+          <p class="card-desc">Receta tradicional, sabor ahumado suave.</p>
+          <p class="price">S/ 12.90 <small>/ 500 g</small></p>
+          <div class="qty-row">
+            <div class="qty-control">
+              <button type="button" onclick="changeQty(3,-1)" aria-label="Reducir cantidad de Salchicha Huachana">&minus;</button>
+              <span class="qty-val" id="qty-3">0</span>
+              <button type="button" onclick="changeQty(3,1)" aria-label="Aumentar cantidad de Salchicha Huachana">+</button>
+            </div>
+            <button type="button" class="btn btn-primary btn-sm add-btn" id="addbtn-3" onclick="addToCart(3)">Agregar</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-id="4" data-cat="jamonadas">
+        <button type="button" class="card-media" onclick="openProductModal(4)" aria-label="Ver ficha de Jamonada Clásica">
+          <span class="pkg-seal" aria-hidden="true">100%<br>ARTESANAL</span>
+          <span class="pkg-top"><span class="mini-logo"><span class="dot"></span>Ventura</span><span>Desde 1988</span></span>
+          <span class="pkg-photo-wrap"></span>
+          <span class="pkg-band">Jamonada Clásica</span>
+        </button>
+        <div class="card-body">
+          <p class="card-cat">Jamonadas</p>
+          <h3><button type="button" onclick="openProductModal(4)">Jamonada Clásica</button></h3>
+          <p class="card-desc">La favorita de la casa, perfecta para el día a día.</p>
+          <p class="price">S/ 11.90 <small>/ 500 g</small></p>
+          <div class="qty-row">
+            <div class="qty-control">
+              <button type="button" onclick="changeQty(4,-1)" aria-label="Reducir cantidad de Jamonada Clásica">&minus;</button>
+              <span class="qty-val" id="qty-4">0</span>
+              <button type="button" onclick="changeQty(4,1)" aria-label="Aumentar cantidad de Jamonada Clásica">+</button>
+            </div>
+            <button type="button" class="btn btn-primary btn-sm add-btn" id="addbtn-4" onclick="addToCart(4)">Agregar</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-id="5" data-cat="ahumados">
+        <button type="button" class="card-media" onclick="openProductModal(5)" aria-label="Ver ficha de Tocino Ahumado">
+          <span class="pkg-seal" aria-hidden="true">100%<br>ARTESANAL</span>
+          <span class="pkg-top"><span class="mini-logo"><span class="dot"></span>Ventura</span><span>Desde 1988</span></span>
+          <span class="pkg-photo-wrap"></span>
+          <span class="pkg-band">Tocino Ahumado</span>
+        </button>
+        <div class="card-body">
+          <p class="card-cat">Ahumados</p>
+          <h3><button type="button" onclick="openProductModal(5)">Tocino Ahumado</button></h3>
+          <p class="card-desc">Ahumado lento para un sabor intenso.</p>
+          <p class="price">S/ 16.90 <small>/ 400 g</small></p>
+          <div class="qty-row">
+            <div class="qty-control">
+              <button type="button" onclick="changeQty(5,-1)" aria-label="Reducir cantidad de Tocino Ahumado">&minus;</button>
+              <span class="qty-val" id="qty-5">0</span>
+              <button type="button" onclick="changeQty(5,1)" aria-label="Aumentar cantidad de Tocino Ahumado">+</button>
+            </div>
+            <button type="button" class="btn btn-primary btn-sm add-btn" id="addbtn-5" onclick="addToCart(5)">Agregar</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-id="6" data-cat="chorizos">
+        <button type="button" class="card-media" onclick="openProductModal(6)" aria-label="Ver ficha de Hot Dog Premium">
+          <span class="pkg-seal" aria-hidden="true">100%<br>ARTESANAL</span>
+          <span class="pkg-top"><span class="mini-logo"><span class="dot"></span>Ventura</span><span>Desde 1988</span></span>
+          <span class="pkg-photo-wrap"><img class="pkg-photo" src="img/chorizos.webp" alt="Hot Dog Premium artesanal de Embutidos Ventura, presentación de 500 g" width="700" height="520" loading="lazy" decoding="async"></span>
+          <span class="pkg-band">Hot Dog Premium</span>
+        </button>
+        <div class="card-body">
+          <p class="card-cat">Chorizos y salchichas</p>
+          <h3><button type="button" onclick="openProductModal(6)">Hot Dog Premium</button></h3>
+          <p class="card-desc">Textura suave, ideal para toda la familia.</p>
+          <p class="price">S/ 13.90 <small>/ 500 g</small></p>
+          <div class="qty-row">
+            <div class="qty-control">
+              <button type="button" onclick="changeQty(6,-1)" aria-label="Reducir cantidad de Hot Dog Premium">&minus;</button>
+              <span class="qty-val" id="qty-6">0</span>
+              <button type="button" onclick="changeQty(6,1)" aria-label="Aumentar cantidad de Hot Dog Premium">+</button>
+            </div>
+            <button type="button" class="btn btn-primary btn-sm add-btn" id="addbtn-6" onclick="addToCart(6)">Agregar</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-id="7" data-cat="especiales">
+        <button type="button" class="card-media" onclick="openProductModal(7)" aria-label="Ver ficha de Salame Español">
+          <span class="pkg-seal" aria-hidden="true">100%<br>ARTESANAL</span>
+          <span class="pkg-top"><span class="mini-logo"><span class="dot"></span>Ventura</span><span>Desde 1988</span></span>
+          <span class="pkg-photo-wrap"></span>
+          <span class="pkg-band">Salame Español</span>
+        </button>
+        <div class="card-body">
+          <p class="card-cat">Especiales</p>
+          <h3><button type="button" onclick="openProductModal(7)">Salame Español</button></h3>
+          <p class="card-desc">Curado al estilo tradicional español.</p>
+          <p class="price">S/ 22.90 <small>/ 400 g</small></p>
+          <div class="qty-row">
+            <div class="qty-control">
+              <button type="button" onclick="changeQty(7,-1)" aria-label="Reducir cantidad de Salame Español">&minus;</button>
+              <span class="qty-val" id="qty-7">0</span>
+              <button type="button" onclick="changeQty(7,1)" aria-label="Aumentar cantidad de Salame Español">+</button>
+            </div>
+            <button type="button" class="btn btn-primary btn-sm add-btn" id="addbtn-7" onclick="addToCart(7)">Agregar</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-id="8" data-cat="especiales">
+        <button type="button" class="card-media" onclick="openProductModal(8)" aria-label="Ver ficha de Longaniza Criolla">
+          <span class="pkg-seal" aria-hidden="true">100%<br>ARTESANAL</span>
+          <span class="pkg-top"><span class="mini-logo"><span class="dot"></span>Ventura</span><span>Desde 1988</span></span>
+          <span class="pkg-photo-wrap"></span>
+          <span class="pkg-band">Longaniza Criolla</span>
+        </button>
+        <div class="card-body">
+          <p class="card-cat">Especiales</p>
+          <h3><button type="button" onclick="openProductModal(8)">Longaniza Criolla</button></h3>
+          <p class="card-desc">Con el toque criollo de siempre.</p>
+          <p class="price">S/ 17.50 <small>/ 500 g</small></p>
+          <div class="qty-row">
+            <div class="qty-control">
+              <button type="button" onclick="changeQty(8,-1)" aria-label="Reducir cantidad de Longaniza Criolla">&minus;</button>
+              <span class="qty-val" id="qty-8">0</span>
+              <button type="button" onclick="changeQty(8,1)" aria-label="Aumentar cantidad de Longaniza Criolla">+</button>
+            </div>
+            <button type="button" class="btn btn-primary btn-sm add-btn" id="addbtn-8" onclick="addToCart(8)">Agregar</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-id="9" data-cat="jamones">
+        <button type="button" class="card-media" onclick="openProductModal(9)" aria-label="Ver ficha de Jamón del País">
+          <span class="pkg-seal" aria-hidden="true">100%<br>ARTESANAL</span>
+          <span class="pkg-top"><span class="mini-logo"><span class="dot"></span>Ventura</span><span>Desde 1988</span></span>
+          <span class="pkg-photo-wrap"><img class="pkg-photo" src="img/jamones.webp" alt="Jamón del País artesanal de Embutidos Ventura, presentación de 500 g" width="700" height="520" loading="lazy" decoding="async"></span>
+          <span class="pkg-band">Jamón del País</span>
+        </button>
+        <div class="card-body">
+          <p class="card-cat">Jamones</p>
+          <h3><button type="button" onclick="openProductModal(9)">Jamón del País</button></h3>
+          <p class="card-desc">Presentación económica y rendidora.</p>
+          <p class="price">S/ 14.90 <small>/ 500 g</small></p>
+          <div class="qty-row">
+            <div class="qty-control">
+              <button type="button" onclick="changeQty(9,-1)" aria-label="Reducir cantidad de Jamón del País">&minus;</button>
+              <span class="qty-val" id="qty-9">0</span>
+              <button type="button" onclick="changeQty(9,1)" aria-label="Aumentar cantidad de Jamón del País">+</button>
+            </div>
+            <button type="button" class="btn btn-primary btn-sm add-btn" id="addbtn-9" onclick="addToCart(9)">Agregar</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-id="10" data-cat="ahumados">
+        <button type="button" class="card-media" onclick="openProductModal(10)" aria-label="Ver ficha de Pechuga de Pavo Ahumada">
+          <span class="pkg-seal" aria-hidden="true">100%<br>ARTESANAL</span>
+          <span class="pkg-top"><span class="mini-logo"><span class="dot"></span>Ventura</span><span>Desde 1988</span></span>
+          <span class="pkg-photo-wrap"></span>
+          <span class="pkg-band">Pechuga de Pavo Ahumada</span>
+        </button>
+        <div class="card-body">
+          <p class="card-cat">Ahumados</p>
+          <h3><button type="button" onclick="openProductModal(10)">Pechuga de Pavo Ahumada</button></h3>
+          <p class="card-desc">Baja en grasa, alta en sabor.</p>
+          <p class="price">S/ 19.90 <small>/ 400 g</small></p>
+          <div class="qty-row">
+            <div class="qty-control">
+              <button type="button" onclick="changeQty(10,-1)" aria-label="Reducir cantidad de Pechuga de Pavo Ahumada">&minus;</button>
+              <span class="qty-val" id="qty-10">0</span>
+              <button type="button" onclick="changeQty(10,1)" aria-label="Aumentar cantidad de Pechuga de Pavo Ahumada">+</button>
+            </div>
+            <button type="button" class="btn btn-primary btn-sm add-btn" id="addbtn-10" onclick="addToCart(10)">Agregar</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-id="11" data-cat="jamonadas">
+        <button type="button" class="card-media" onclick="openProductModal(11)" aria-label="Ver ficha de Jamonada Especial">
+          <span class="pkg-seal" aria-hidden="true">100%<br>ARTESANAL</span>
+          <span class="pkg-top"><span class="mini-logo"><span class="dot"></span>Ventura</span><span>Desde 1988</span></span>
+          <span class="pkg-photo-wrap"></span>
+          <span class="pkg-band">Jamonada Especial</span>
+        </button>
+        <div class="card-body">
+          <p class="card-cat">Jamonadas</p>
+          <h3><button type="button" onclick="openProductModal(11)">Jamonada Especial</button></h3>
+          <p class="card-desc">Receta mejorada con más carne selecta.</p>
+          <p class="price">S/ 13.90 <small>/ 500 g</small></p>
+          <div class="qty-row">
+            <div class="qty-control">
+              <button type="button" onclick="changeQty(11,-1)" aria-label="Reducir cantidad de Jamonada Especial">&minus;</button>
+              <span class="qty-val" id="qty-11">0</span>
+              <button type="button" onclick="changeQty(11,1)" aria-label="Aumentar cantidad de Jamonada Especial">+</button>
+            </div>
+            <button type="button" class="btn btn-primary btn-sm add-btn" id="addbtn-11" onclick="addToCart(11)">Agregar</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-id="12" data-cat="especiales">
+        <button type="button" class="card-media" onclick="openProductModal(12)" aria-label="Ver ficha de Chorizo Español">
+          <span class="pkg-seal" aria-hidden="true">100%<br>ARTESANAL</span>
+          <span class="pkg-top"><span class="mini-logo"><span class="dot"></span>Ventura</span><span>Desde 1988</span></span>
+          <span class="pkg-photo-wrap"></span>
+          <span class="pkg-band">Chorizo Español</span>
+        </button>
+        <div class="card-body">
+          <p class="card-cat">Especiales</p>
+          <h3><button type="button" onclick="openProductModal(12)">Chorizo Español</button></h3>
+          <p class="card-desc">Curado, con pimentón español.</p>
+          <p class="price">S/ 21.90 <small>/ 400 g</small></p>
+          <div class="qty-row">
+            <div class="qty-control">
+              <button type="button" onclick="changeQty(12,-1)" aria-label="Reducir cantidad de Chorizo Español">&minus;</button>
+              <span class="qty-val" id="qty-12">0</span>
+              <button type="button" onclick="changeQty(12,1)" aria-label="Aumentar cantidad de Chorizo Español">+</button>
+            </div>
+            <button type="button" class="btn btn-primary btn-sm add-btn" id="addbtn-12" onclick="addToCart(12)">Agregar</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p id="noResults" hidden>No encontramos productos con esa búsqueda. Prueba con otro término.</p>
+  </div>
+</section>
+
+<section class="section about" id="nosotros" aria-labelledby="nosotrosTitle">
+  <div class="container about-grid">
+    <div class="about-media reveal">
+      <div class="frame">
+        <div class="disc"><img src="img/logo.webp" alt="Logotipo de Embutidos Ventura" width="300" height="300" loading="lazy"></div>
+      </div>
+      <p class="badge-year"><strong>1988</strong><span>AÑO DE&nbsp;FUNDACIÓN</span></p>
+    </div>
+    <div class="about-copy reveal">
+      <p class="kicker">Nuestra historia</p>
+      <h2 id="nosotrosTitle">Más de 35 años llevando tradición a tu mesa</h2>
+      <p>Embutidos Ventura nació en 1988 como un pequeño taller familiar dedicado a elaborar embutidos con recetas propias. Desde entonces mantenemos el mismo compromiso: ingredientes seleccionados, procesos cuidadosos y el sabor de siempre.</p>
+      <p>Hoy seguimos siendo un negocio cercano a nuestros clientes: puedes revisar el catálogo aquí y coordinar tu pedido directamente por WhatsApp, de forma rápida y personalizada.</p>
+      <ul class="about-list">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Recetas artesanales</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Atención personalizada</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Pedidos por WhatsApp</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Presentaciones familiares</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="cta-banner reveal">
+      <div>
+        <h2>¿Ya sabes qué llevar?</h2>
+        <p>Arma tu pedido y envíalo directo por WhatsApp. Te confirmamos disponibilidad, precio final y coordinamos la entrega.</p>
+      </div>
+      <a class="btn btn-whatsapp" data-wsp href="#" target="_blank" rel="noopener">
+        <svg viewBox="0 0 32 32" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M16.04 3C9.37 3 3.98 8.39 3.98 15.06c0 2.24.6 4.36 1.7 6.19L3 29l7.94-2.6a12 12 0 0 0 5.1 1.13h.01c6.66 0 12.06-5.4 12.06-12.06C28.11 8.39 22.71 3 16.04 3zm0 21.94a9.9 9.9 0 0 1-5.05-1.39l-.36-.21-4.71 1.55 1.55-4.59-.24-.38a9.86 9.86 0 0 1-1.5-5.26c0-5.47 4.45-9.92 9.93-9.92 5.47 0 9.92 4.45 9.92 9.92s-4.45 9.28-9.54 9.28zm5.44-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.65-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.87 1.22 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/></svg> Chatear por WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section faq" id="faq" aria-labelledby="faqTitle">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="kicker">Antes de pedir</p>
+      <h2 id="faqTitle">Preguntas frecuentes</h2>
+      <p>Lo que más nos consultan sobre envíos, pagos y pedidos.</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-0" onclick="toggleFaq(this)">
+          <span>¿Hacen delivery? ¿A qué zonas?</span><span class="plus" aria-hidden="true">+</span>
+        </button></h3>
+        <div class="faq-a" id="faq-0" data-open="false">Sí. Actualmente entregamos en Lima Metropolitana. Escríbenos por WhatsApp con tu distrito y te confirmamos la cobertura.</div>
+      </div>
+      <div class="faq-item">
+        <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-1" onclick="toggleFaq(this)">
+          <span>¿Cuánto cuesta el envío?</span><span class="plus" aria-hidden="true">+</span>
+        </button></h3>
+        <div class="faq-a" id="faq-1" data-open="false">Se coordina por WhatsApp según el distrito. Al enviarnos tu pedido te confirmamos el costo exacto antes de que lo apruebes.</div>
+      </div>
+      <div class="faq-item">
+        <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-2" onclick="toggleFaq(this)">
+          <span>¿Hay pedido mínimo?</span><span class="plus" aria-hidden="true">+</span>
+        </button></h3>
+        <div class="faq-a" id="faq-2" data-open="false">El pedido mínimo para delivery es de S/ 50. Para compras menores puedes recogerlas directamente en el local.</div>
+      </div>
+      <div class="faq-item">
+        <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-3" onclick="toggleFaq(this)">
+          <span>¿En cuánto tiempo llega mi pedido?</span><span class="plus" aria-hidden="true">+</span>
+        </button></h3>
+        <div class="faq-a" id="faq-3" data-open="false">Entre 24 a 48 horas desde que confirmas el pedido, según tu zona y disponibilidad.</div>
+      </div>
+      <div class="faq-item">
+        <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-4" onclick="toggleFaq(this)">
+          <span>¿Qué formas de pago aceptan?</span><span class="plus" aria-hidden="true">+</span>
+        </button></h3>
+        <div class="faq-a" id="faq-4" data-open="false">Aceptamos Yape, Plin, transferencia bancaria y efectivo contra entrega.</div>
+      </div>
+      <div class="faq-item">
+        <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-5" onclick="toggleFaq(this)">
+          <span>¿Venden al por mayor a bodegas o restaurantes?</span><span class="plus" aria-hidden="true">+</span>
+        </button></h3>
+        <div class="faq-a" id="faq-5" data-open="false">Sí. Manejamos precios especiales por volumen. Escríbenos por WhatsApp indicando qué productos y qué cantidades necesitas y te enviamos una cotización.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section contact" id="contacto" aria-labelledby="contactoTitle">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="kicker">Contáctanos</p>
+      <h2 id="contactoTitle">Estamos para ayudarte</h2>
+      <p>Escríbenos, llámanos o visítanos.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="info-card reveal">
+        <div class="info-row">
+          <span class="ic"><svg viewBox="0 0 32 32" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M16.04 3C9.37 3 3.98 8.39 3.98 15.06c0 2.24.6 4.36 1.7 6.19L3 29l7.94-2.6a12 12 0 0 0 5.1 1.13h.01c6.66 0 12.06-5.4 12.06-12.06C28.11 8.39 22.71 3 16.04 3zm0 21.94a9.9 9.9 0 0 1-5.05-1.39l-.36-.21-4.71 1.55 1.55-4.59-.24-.38a9.86 9.86 0 0 1-1.5-5.26c0-5.47 4.45-9.92 9.93-9.92 5.47 0 9.92 4.45 9.92 9.92s-4.45 9.28-9.54 9.28zm5.44-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.65-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.87 1.22 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/></svg></span>
+          <span><strong>WhatsApp</strong><a data-wsp href="#" target="_blank" rel="noopener">+51 965 141 021</a></span>
+        </div>
+        <div class="info-row">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+          <span><strong>Teléfono</strong><a href="tel:+51965141021">+51 965 141 021</a></span>
+        </div>
+        <div class="info-row">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <span><strong>Dirección</strong><span>Av. Ejemplo 123, Lima</span></span>
+        </div>
+        <div class="info-row">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+          <span><strong>Horario de atención</strong><span>Lunes a sábado, 8:00am – 6:00pm</span></span>
+        </div>
+      </div>
+      <div class="map-card reveal">
+        <div>
+          <span class="pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <h3>Embutidos Ventura</h3>
+          <p>Incrusta aquí tu ubicación de Google Maps cuando tengas la dirección definitiva del local.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="img/logo.webp" alt="" width="46" height="46" loading="lazy">
+          <strong>Embutidos Ventura</strong>
+        </div>
+        <p class="footer-tagline">Embutidos artesanales elaborados con recetas propias desde 1988. Pide por WhatsApp y coordinamos tu entrega.</p>
+        
+      </div>
+      <div class="footer-col">
+        <h2>Navegación</h2>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#productos">Productos</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#faq">Preguntas frecuentes</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Categorías</h2>
+        <ul><li><a href="#productos">Jamones</a></li><li><a href="#productos">Chorizos y salchichas</a></li><li><a href="#productos">Jamonadas</a></li><li><a href="#productos">Ahumados</a></li><li><a href="#productos">Especiales</a></li></ul>
+      </div>
+      <div class="footer-col">
+        <h2>Contacto</h2>
+        <ul>
+          <li><a href="tel:+51965141021">+51 965 141 021</a></li>
+          <li>Av. Ejemplo 123, Lima</li>
+          <li>Lun a Sáb: 8:00am – 6:00pm</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year">2026</span> Embutidos Ventura. Todos los derechos reservados.</span>
+      <span>Imágenes de producto referenciales.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="fab-stack">
+  <button type="button" class="fab fab-cart" onclick="openCart()" aria-label="Ver mi pedido" aria-haspopup="dialog">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+    <span class="badge" id="fabCartBadge" hidden>0</span>
+  </button>
+  <a class="fab fab-whatsapp" data-wsp href="#" target="_blank" rel="noopener" aria-label="Escribirnos por WhatsApp">
+    <svg viewBox="0 0 32 32" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M16.04 3C9.37 3 3.98 8.39 3.98 15.06c0 2.24.6 4.36 1.7 6.19L3 29l7.94-2.6a12 12 0 0 0 5.1 1.13h.01c6.66 0 12.06-5.4 12.06-12.06C28.11 8.39 22.71 3 16.04 3zm0 21.94a9.9 9.9 0 0 1-5.05-1.39l-.36-.21-4.71 1.55 1.55-4.59-.24-.38a9.86 9.86 0 0 1-1.5-5.26c0-5.47 4.45-9.92 9.93-9.92 5.47 0 9.92 4.45 9.92 9.92s-4.45 9.28-9.54 9.28zm5.44-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.65-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.87 1.22 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/></svg>
+  </a>
+</div>
+
+<p class="sr-only" id="cartLive" role="status" aria-live="polite"></p>
+
+<div class="overlay" id="cartOverlay" data-open="false" onclick="closeCart()"></div>
+<div class="cart-panel" id="cartPanel" data-open="false" role="dialog" aria-modal="true" aria-labelledby="cartTitle" aria-hidden="true" tabindex="-1">
+  <div class="cart-head">
+    <h2 id="cartTitle">Tu pedido</h2>
+    <button type="button" class="close-btn" onclick="closeCart()" aria-label="Cerrar pedido">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-foot">
+    <p class="cart-total-row"><span>Total estimado</span><span id="cartTotal">S/ 0.00</span></p>
+    <a class="btn btn-whatsapp btn-block" id="cartWspBtn" href="#" target="_blank" rel="noopener">
+      <svg viewBox="0 0 32 32" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M16.04 3C9.37 3 3.98 8.39 3.98 15.06c0 2.24.6 4.36 1.7 6.19L3 29l7.94-2.6a12 12 0 0 0 5.1 1.13h.01c6.66 0 12.06-5.4 12.06-12.06C28.11 8.39 22.71 3 16.04 3zm0 21.94a9.9 9.9 0 0 1-5.05-1.39l-.36-.21-4.71 1.55 1.55-4.59-.24-.38a9.86 9.86 0 0 1-1.5-5.26c0-5.47 4.45-9.92 9.93-9.92 5.47 0 9.92 4.45 9.92 9.92s-4.45 9.28-9.54 9.28zm5.44-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.65-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.87 1.22 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/></svg> Enviar pedido por WhatsApp
+    </a>
+    <p class="cart-note">Al confirmar se abrirá WhatsApp con el detalle de tu pedido para coordinar pago y entrega.</p>
+  </div>
+</div>
+
+<div class="pdp-overlay" id="pdpOverlay" data-open="false" onclick="if(event.target===this)closeProductModal()">
+  <div class="pdp-modal" id="pdpModal" role="dialog" aria-modal="true" aria-labelledby="pdpTitle" aria-hidden="true" tabindex="-1">
+    <button type="button" class="close-btn pdp-close" onclick="closeProductModal()" aria-label="Cerrar ficha de producto">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <nav class="pdp-breadcrumb" id="pdpBreadcrumb" aria-label="Ruta de navegación"></nav>
+    <div class="pdp-body" id="pdpBody"></div>
+    <div class="pdp-suggested" id="pdpSuggested"></div>
+  </div>
+</div>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FoodEstablishment","@id":"https://embutidosventura.pe/#negocio","name":"Embutidos Ventura","description":"Embutidos artesanales elaborados en Lima desde 1988 con recetas propias.","foundingDate":"1988","url":"https://embutidosventura.pe/","image":"https://embutidosventura.pe/img/logo.webp","telephone":"+51 965 141 021","servesCuisine":"Embutidos artesanales","priceRange":"S/ 11 - S/ 23","address":{"@type":"PostalAddress","streetAddress":"Av. Ejemplo 123","addressLocality":"Lima","addressCountry":"PE"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"08:00","closes":"18:00"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Catálogo de Embutidos Ventura","numberOfItems":12,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Product","name":"Jamón Inglés","description":"Jamón cocido elaborado con carne de cerdo seleccionada, curado y cocido lentamente para lograr una textura suave y un sabor delicado. Ideal para sándwiches, piqueos o tabla de fiambres.","category":"Jamones","image":"https://embutidosventura.pe/img/jamones.webp","brand":{"@type":"Brand","name":"Embutidos Ventura"},"offers":{"@type":"Offer","price":"18.90","priceCurrency":"PEN","availability":"https://schema.org/InStock","seller":{"@id":"https://embutidosventura.pe/#negocio"}}}},{"@type":"ListItem","position":2,"item":{"@type":"Product","name":"Chorizo Parrillero","description":"Sazonado con nuestra receta propia y listo para llevar directo a la parrilla o sartén. Perfecto para parrilladas, piqueos o el desayuno de fin de semana.","category":"Chorizos y salchichas","image":"https://embutidosventura.pe/img/chorizos.webp","brand":{"@type":"Brand","name":"Embutidos Ventura"},"offers":{"@type":"Offer","price":"15.50","priceCurrency":"PEN","availability":"https://schema.org/InStock","seller":{"@id":"https://embutidosventura.pe/#negocio"}}}},{"@type":"ListItem","position":3,"item":{"@type":"Product","name":"Salchicha Huachana","description":"Elaborada con la receta tradicional huachana, con su característico color y sabor ahumado suave. Ideal para desayunos, tortillas y piqueos.","category":"Chorizos y salchichas","image":"https://embutidosventura.pe/img/salchicha-huachana.webp","brand":{"@type":"Brand","name":"Embutidos Ventura"},"offers":{"@type":"Offer","price":"12.90","priceCurrency":"PEN","availability":"https://schema.org/InStock","seller":{"@id":"https://embutidosventura.pe/#negocio"}}}},{"@type":"ListItem","position":4,"item":{"@type":"Product","name":"Jamonada Clásica","description":"Nuestra receta clásica de siempre: suave, jugosa y con el sabor de casa. Ideal para el lonche diario, loncheras escolares o sándwiches rápidos.","category":"Jamonadas","image":"https://embutidosventura.pe/img/jamonadas.webp","brand":{"@type":"Brand","name":"Embutidos Ventura"},"offers":{"@type":"Offer","price":"11.90","priceCurrency":"PEN","availability":"https://schema.org/InStock","seller":{"@id":"https://embutidosventura.pe/#negocio"}}}},{"@type":"ListItem","position":5,"item":{"@type":"Product","name":"Tocino Ahumado","description":"Pasa por un proceso de ahumado lento que le da su característico aroma y sabor intenso. Perfecto para desayunos, pastas y sándwiches gourmet.","category":"Ahumados","image":"https://embutidosventura.pe/img/ahumados.webp","brand":{"@type":"Brand","name":"Embutidos Ventura"},"offers":{"@type":"Offer","price":"16.90","priceCurrency":"PEN","availability":"https://schema.org/InStock","seller":{"@id":"https://embutidosventura.pe/#negocio"}}}},{"@type":"ListItem","position":6,"item":{"@type":"Product","name":"Hot Dog Premium","description":"De textura suave y sabor equilibrado, elaborado con carne seleccionada. El favorito de los más pequeños de la casa.","category":"Chorizos y salchichas","image":"https://embutidosventura.pe/img/chorizos.webp","brand":{"@type":"Brand","name":"Embutidos Ventura"},"offers":{"@type":"Offer","price":"13.90","priceCurrency":"PEN","availability":"https://schema.org/InStock","seller":{"@id":"https://embutidosventura.pe/#negocio"}}}},{"@type":"ListItem","position":7,"item":{"@type":"Product","name":"Salame Español","description":"Parte de nuestra línea de curados especiales, con tiempos de curado más largos para lograr un sabor más intenso. Ideal para tablas de piqueo y aperitivos.","category":"Especiales","image":"https://embutidosventura.pe/img/especiales.webp","brand":{"@type":"Brand","name":"Embutidos Ventura"},"offers":{"@type":"Offer","price":"22.90","priceCurrency":"PEN","availability":"https://schema.org/InStock","seller":{"@id":"https://embutidosventura.pe/#negocio"}}}},{"@type":"ListItem","position":8,"item":{"@type":"Product","name":"Longaniza Criolla","description":"Con el sazón criollo de siempre, aliñada con especias peruanas. Ideal para parrillas, guisos y desayunos contundentes.","category":"Especiales","image":"https://embutidosventura.pe/img/especiales.webp","brand":{"@type":"Brand","name":"Embutidos Ventura"},"offers":{"@type":"Offer","price":"17.50","priceCurrency":"PEN","availability":"https://schema.org/InStock","seller":{"@id":"https://embutidosventura.pe/#negocio"}}}},{"@type":"ListItem","position":9,"item":{"@type":"Product","name":"Jamón del País","description":"Nuestra opción más rendidora, con el mismo cuidado en la elaboración. Pensada para familias grandes y para el consumo diario.","category":"Jamones","image":"https://embutidosventura.pe/img/jamones.webp","brand":{"@type":"Brand","name":"Embutidos Ventura"},"offers":{"@type":"Offer","price":"14.90","priceCurrency":"PEN","availability":"https://schema.org/InStock","seller":{"@id":"https://embutidosventura.pe/#negocio"}}}},{"@type":"ListItem","position":10,"item":{"@type":"Product","name":"Pechuga de Pavo Ahumada","description":"Pechuga de pavo ahumada lentamente, más baja en grasa que los embutidos tradicionales pero con todo el sabor del ahumado. Ideal para quienes cuidan su alimentación.","category":"Ahumados","image":"https://embutidosventura.pe/img/ahumados.webp","brand":{"@type":"Brand","name":"Embutidos Ventura"},"offers":{"@type":"Offer","price":"19.90","priceCurrency":"PEN","availability":"https://schema.org/InStock","seller":{"@id":"https://embutidosventura.pe/#negocio"}}}},{"@type":"ListItem","position":11,"item":{"@type":"Product","name":"Jamonada Especial","description":"Versión mejorada de nuestra jamonada clásica, con mayor proporción de carne selecta y un sabor más definido.","category":"Jamonadas","image":"https://embutidosventura.pe/img/jamonadas.webp","brand":{"@type":"Brand","name":"Embutidos Ventura"},"offers":{"@type":"Offer","price":"13.90","priceCurrency":"PEN","availability":"https://schema.org/InStock","seller":{"@id":"https://embutidosventura.pe/#negocio"}}}},{"@type":"ListItem","position":12,"item":{"@type":"Product","name":"Chorizo Español","description":"Curado al estilo español, aromatizado con pimentón. Se puede consumir en frío como piqueo o usarse para dar sabor a guisos y arroces.","category":"Especiales","image":"https://embutidosventura.pe/img/especiales.webp","brand":{"@type":"Brand","name":"Embutidos Ventura"},"offers":{"@type":"Offer","price":"21.90","priceCurrency":"PEN","availability":"https://schema.org/InStock","seller":{"@id":"https://embutidosventura.pe/#negocio"}}}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Hacen delivery? ¿A qué zonas?","acceptedAnswer":{"@type":"Answer","text":"Sí. Actualmente entregamos en Lima Metropolitana. Escríbenos por WhatsApp con tu distrito y te confirmamos la cobertura."}},{"@type":"Question","name":"¿Cuánto cuesta el envío?","acceptedAnswer":{"@type":"Answer","text":"Se coordina por WhatsApp según el distrito. Al enviarnos tu pedido te confirmamos el costo exacto antes de que lo apruebes."}},{"@type":"Question","name":"¿Hay pedido mínimo?","acceptedAnswer":{"@type":"Answer","text":"El pedido mínimo para delivery es de S/ 50. Para compras menores puedes recogerlas directamente en el local."}},{"@type":"Question","name":"¿En cuánto tiempo llega mi pedido?","acceptedAnswer":{"@type":"Answer","text":"Entre 24 a 48 horas desde que confirmas el pedido, según tu zona y disponibilidad."}},{"@type":"Question","name":"¿Qué formas de pago aceptan?","acceptedAnswer":{"@type":"Answer","text":"Aceptamos Yape, Plin, transferencia bancaria y efectivo contra entrega."}},{"@type":"Question","name":"¿Venden al por mayor a bodegas o restaurantes?","acceptedAnswer":{"@type":"Answer","text":"Sí. Manejamos precios especiales por volumen. Escríbenos por WhatsApp indicando qué productos y qué cantidades necesitas y te enviamos una cotización."}}]}</script>
+<script>window.VENTURA={"productos":[{"id":1,"nombre":"Jamón Inglés","cat":"jamones","img":"jamones","precio":18.9,"unidad":"500 g","resumen":"Jamón cocido clásico, ideal para sándwiches.","descripcion":"Jamón cocido elaborado con carne de cerdo seleccionada, curado y cocido lentamente para lograr una textura suave y un sabor delicado. Ideal para sándwiches, piqueos o tabla de fiambres.","preparacion":"Listo para consumir. Sírvelo frío en láminas para sándwiches y ensaladas, o dale un golpe de sartén si lo prefieres tibio.","rendimiento":"Rinde aproximadamente 4 a 6 porciones para sándwiches, según el grosor del corte."},{"id":2,"nombre":"Chorizo Parrillero","cat":"chorizos","img":"chorizos","precio":15.5,"unidad":"500 g","resumen":"Sazonado para llevar directo a la parrilla.","descripcion":"Sazonado con nuestra receta propia y listo para llevar directo a la parrilla o sartén. Perfecto para parrilladas, piqueos o el desayuno de fin de semana.","preparacion":"Cocinar a fuego medio en sartén o parrilla durante 10 a 15 minutos, volteando ocasionalmente, hasta que esté dorado por fuera y bien cocido por dentro.","rendimiento":"Rinde aproximadamente 4 a 5 porciones, según el acompañamiento."},{"id":3,"nombre":"Salchicha Huachana","cat":"chorizos","img":"salchicha-huachana","precio":12.9,"unidad":"500 g","resumen":"Receta tradicional, sabor ahumado suave.","descripcion":"Elaborada con la receta tradicional huachana, con su característico color y sabor ahumado suave. Ideal para desayunos, tortillas y piqueos.","preparacion":"Retira la tripa si lo prefieres, desmenuza y sofríe a fuego medio de 8 a 10 minutos hasta que esté bien cocida.","rendimiento":"Rinde aproximadamente 4 a 5 porciones."},{"id":4,"nombre":"Jamonada Clásica","cat":"jamonadas","img":"jamonadas","precio":11.9,"unidad":"500 g","resumen":"La favorita de la casa, perfecta para el día a día.","descripcion":"Nuestra receta clásica de siempre: suave, jugosa y con el sabor de casa. Ideal para el lonche diario, loncheras escolares o sándwiches rápidos.","preparacion":"Listo para consumir. Córtala en láminas finas y sírvela fría, o dórala unos minutos en sartén.","rendimiento":"Rinde aproximadamente 5 a 7 porciones para sándwiches."},{"id":5,"nombre":"Tocino Ahumado","cat":"ahumados","img":"ahumados","precio":16.9,"unidad":"400 g","resumen":"Ahumado lento para un sabor intenso.","descripcion":"Pasa por un proceso de ahumado lento que le da su característico aroma y sabor intenso. Perfecto para desayunos, pastas y sándwiches gourmet.","preparacion":"Fríe en sartén a fuego medio de 3 a 5 minutos por lado, sin aceite adicional, hasta lograr el punto crocante que prefieras.","rendimiento":"Rinde aproximadamente 4 a 6 porciones."},{"id":6,"nombre":"Hot Dog Premium","cat":"chorizos","img":"chorizos","precio":13.9,"unidad":"500 g","resumen":"Textura suave, ideal para toda la familia.","descripcion":"De textura suave y sabor equilibrado, elaborado con carne seleccionada. El favorito de los más pequeños de la casa.","preparacion":"Calentar en agua caliente (sin hervir) por 5 minutos, o dorar en sartén o parrilla por 3 a 4 minutos.","rendimiento":"Rinde aproximadamente 5 a 6 porciones."},{"id":7,"nombre":"Salame Español","cat":"especiales","img":"especiales","precio":22.9,"unidad":"400 g","resumen":"Curado al estilo tradicional español.","descripcion":"Parte de nuestra línea de curados especiales, con tiempos de curado más largos para lograr un sabor más intenso. Ideal para tablas de piqueo y aperitivos.","preparacion":"Listo para consumir, cortado en láminas finas. Ideal para tablas con quesos, aceitunas y pan artesanal.","rendimiento":"Rinde aproximadamente 6 a 8 porciones como piqueo."},{"id":8,"nombre":"Longaniza Criolla","cat":"especiales","img":"especiales","precio":17.5,"unidad":"500 g","resumen":"Con el toque criollo de siempre.","descripcion":"Con el sazón criollo de siempre, aliñada con especias peruanas. Ideal para parrillas, guisos y desayunos contundentes.","preparacion":"Cocinar a fuego medio en sartén o parrilla de 12 a 15 minutos, volteando hasta dorar de manera pareja.","rendimiento":"Rinde aproximadamente 4 a 5 porciones."},{"id":9,"nombre":"Jamón del País","cat":"jamones","img":"jamones","precio":14.9,"unidad":"500 g","resumen":"Presentación económica y rendidora.","descripcion":"Nuestra opción más rendidora, con el mismo cuidado en la elaboración. Pensada para familias grandes y para el consumo diario.","preparacion":"Listo para consumir. Córtalo en láminas y sírvelo frío, o caliéntalo brevemente en sartén.","rendimiento":"Rinde aproximadamente 5 a 7 porciones para sándwiches."},{"id":10,"nombre":"Pechuga de Pavo Ahumada","cat":"ahumados","img":"ahumados","precio":19.9,"unidad":"400 g","resumen":"Baja en grasa, alta en sabor.","descripcion":"Pechuga de pavo ahumada lentamente, más baja en grasa que los embutidos tradicionales pero con todo el sabor del ahumado. Ideal para quienes cuidan su alimentación.","preparacion":"Listo para consumir en frío, cortado en láminas finas. También puedes darle un toque de plancha por 2 a 3 minutos.","rendimiento":"Rinde aproximadamente 4 a 6 porciones."},{"id":11,"nombre":"Jamonada Especial","cat":"jamonadas","img":"jamonadas","precio":13.9,"unidad":"500 g","resumen":"Receta mejorada con más carne selecta.","descripcion":"Versión mejorada de nuestra jamonada clásica, con mayor proporción de carne selecta y un sabor más definido.","preparacion":"Listo para consumir. Córtala en láminas y sírvela fría o ligeramente dorada en sartén.","rendimiento":"Rinde aproximadamente 5 a 7 porciones para sándwiches."},{"id":12,"nombre":"Chorizo Español","cat":"especiales","img":"especiales","precio":21.9,"unidad":"400 g","resumen":"Curado, con pimentón español.","descripcion":"Curado al estilo español, aromatizado con pimentón. Se puede consumir en frío como piqueo o usarse para dar sabor a guisos y arroces.","preparacion":"Listo para consumir en láminas finas. Para guisos, córtalo en rodajas y sofríe 2 a 3 minutos antes de añadir el resto de ingredientes.","rendimiento":"Rinde aproximadamente 6 a 8 porciones como piqueo."}],"categorias":{"jamones":"Jamones","chorizos":"Chorizos y salchichas","jamonadas":"Jamonadas","ahumados":"Ahumados","especiales":"Especiales"},"whatsapp":{"numero":"51965141021"},"negocio":{"nombre":"Embutidos Ventura"},"imgUrls":{"jamones":"img/jamones.webp","chorizos":"img/chorizos.webp","salchicha-huachana":"img/salchicha-huachana.webp"},"textos":{"beneficioEcommerce":"Arma tu pedido aquí y coordina la entrega directo por WhatsApp. Te confirmamos disponibilidad, precio final, costo de envío y coordinamos el pago y la entrega.","conservacion":"Conservar en refrigeración entre 0 °C y 4 °C, en su empaque original, y consumir según la fecha indicada en el envase. Una vez abierto, mantener refrigerado y consumir en el menor tiempo posible."}};</script>
+<script src="js/app.js" defer></script>
+</body>
+</html>

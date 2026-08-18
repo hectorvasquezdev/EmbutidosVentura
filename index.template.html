@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Embutidos Ventura | Embutidos artesanales en Lima desde 1988</title>
+<meta name="description" content="Jamones, chorizos, jamonadas y ahumados artesanales elaborados en Lima desde 1988 con recetas propias. Arma tu pedido y coordina la entrega por WhatsApp.">
+<link rel="canonical" href="{{DOMINIO}}/">
+<meta name="theme-color" content="#c1272d">
+<meta name="robots" content="index, follow, max-image-preview:large">
+
+<!-- Open Graph: controla como se ve el enlace al compartirlo por WhatsApp -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_PE">
+<meta property="og:site_name" content="Embutidos Ventura">
+<meta property="og:title" content="Embutidos Ventura | Embutidos artesanales en Lima desde 1988">
+<meta property="og:description" content="Jamones, chorizos, jamonadas y ahumados artesanales con recetas propias. Pide por WhatsApp.">
+<meta property="og:url" content="{{DOMINIO}}/">
+<meta property="og:image" content="{{DOMINIO}}/img/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Embutidos Ventura, embutidos artesanales desde 1988">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Embutidos Ventura | Embutidos artesanales en Lima desde 1988">
+<meta name="twitter:description" content="Jamones, chorizos, jamonadas y ahumados artesanales con recetas propias. Pide por WhatsApp.">
+<meta name="twitter:image" content="{{DOMINIO}}/img/og-cover.jpg">
+
+<link rel="icon" href="{{IMGBASE}}logo{{IMGEXT}}" type="image/webp">
+<link rel="apple-touch-icon" href="{{IMGBASE}}logo{{IMGEXT}}">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+{{HERO_PRELOAD}}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Playfair+Display:wght@700&display=swap">
+{{CSS}}
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Saltar al contenido principal</a>
+<div class="progress-bar" id="progressBar" aria-hidden="true"></div>
+
+<div class="announce-bar" id="announceBar">
+  <div class="container announce-inner">
+    <span>Arma tu pedido aquí y coordina la entrega directo por WhatsApp</span>
+    <button type="button" class="announce-close" onclick="closeAnnounce()" aria-label="Cerrar aviso">&times;</button>
+  </div>
+</div>
+
+<header>
+  <div class="container navwrap">
+    <a href="#inicio" class="brand">
+      <img src="{{IMGBASE}}logo{{IMGEXT}}" alt="" width="52" height="52" fetchpriority="high">
+      <span class="brand-text">
+        <strong>Embutidos Ventura</strong>
+        <small>Desde 1988</small>
+      </span>
+    </a>
+
+    <div class="header-search">
+      <label for="searchInput" class="sr-only">Buscar productos del catálogo</label>
+      <input type="search" id="searchInput" placeholder="¿Qué embutido buscas hoy?" autocomplete="off">
+      <svg class="search-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+    </div>
+
+    <div class="nav-actions">
+      <button type="button" class="icon-btn" onclick="openCart()" aria-label="Ver mi pedido" aria-haspopup="dialog">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        <span class="badge" id="navCartBadge" hidden>0</span>
+      </button>
+      <a class="btn btn-whatsapp btn-sm" data-wsp href="#" target="_blank" rel="noopener">
+        {{ICON_WSP_SM}} Escríbenos
+      </a>
+      <button type="button" class="menu-toggle" onclick="toggleMobileNav(this)" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileNav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <nav id="mobileNav" data-open="false" aria-label="Menú móvil">
+    <div class="header-search">
+      <label for="searchInputMobile" class="sr-only">Buscar productos del catálogo</label>
+      <input type="search" id="searchInputMobile" placeholder="¿Qué embutido buscas hoy?" autocomplete="off">
+      <svg class="search-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+    </div>
+    <a href="#inicio">Inicio</a>
+    <a href="#productos">Productos</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#faq">Preguntas frecuentes</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <nav class="catnav" aria-label="Categorías de productos">
+    <div class="container catnav-inner" id="catNav">
+      <button type="button" class="catnav-btn" data-cat="todos" aria-current="true">Todo</button>
+      {{CATNAV}}
+      <span class="catnav-sep" aria-hidden="true"></span>
+      <a href="#nosotros" class="catnav-link">Nosotros</a>
+      <a href="#contacto" class="catnav-link">Contacto</a>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+
+<section class="hero" id="inicio">
+  <div class="container hero-grid">
+    <div>
+      <p class="hero-eyebrow">Embutidos artesanales · Lima, Perú</p>
+      <h1>Sabor tradicional desde 1988</h1>
+      <p class="lead">En Embutidos Ventura elaboramos jamones, chorizos, salchichas y jamonadas con recetas de siempre e ingredientes seleccionados. Pide tus productos y coordina la entrega directo por WhatsApp.</p>
+      <div class="hero-actions">
+        <a href="#productos" class="btn btn-primary">Ver productos</a>
+        <a class="btn btn-outline" data-wsp href="#" target="_blank" rel="noopener">Comprar por WhatsApp</a>
+      </div>
+    </div>
+    <div class="hero-photo-panel">
+      <span class="hero-badge-logo"><img src="{{IMGBASE}}logo{{IMGEXT}}" alt="" width="64" height="64"></span>
+      {{HERO_IMG}}
+      <p class="hero-photo-caption">Elaborado en Lima · Recetas propias desde 1988</p>
+    </div>
+  </div>
+</section>
+
+<div class="trust">
+  <div class="container">
+    <div class="trust-item">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg></span>
+      <span><strong>Calidad artesanal</strong><span>Recetas propias desde 1988</span></span>
+    </div>
+    <div class="trust-item">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span>
+      <span><strong>Ingredientes seleccionados</strong><span>Insumos frescos y de confianza</span></span>
+    </div>
+    <div class="trust-item">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="3" width="15" height="13"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></span>
+      <span><strong>Entrega coordinada</strong><span>Pide y coordina por WhatsApp</span></span>
+    </div>
+    <div class="trust-item">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+      <span><strong>Más de 35 años</strong><span>De experiencia en el rubro</span></span>
+    </div>
+  </div>
+</div>
+
+<section class="section" id="productos" aria-labelledby="productosTitle">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="kicker">Nuestro catálogo</p>
+      <h2 id="productosTitle">Productos</h2>
+      <p>Elaboración artesanal, presentaciones para el día a día y para compartir.</p>
+    </div>
+    <div class="grid" id="productGrid">
+{{CATALOGO}}
+    </div>
+    <p id="noResults" hidden>No encontramos productos con esa búsqueda. Prueba con otro término.</p>
+  </div>
+</section>
+
+<section class="section about" id="nosotros" aria-labelledby="nosotrosTitle">
+  <div class="container about-grid">
+    <div class="about-media reveal">
+      <div class="frame">
+        <div class="disc"><img src="{{IMGBASE}}logo{{IMGEXT}}" alt="Logotipo de Embutidos Ventura" width="300" height="300" loading="lazy"></div>
+      </div>
+      <p class="badge-year"><strong>1988</strong><span>AÑO DE&nbsp;FUNDACIÓN</span></p>
+    </div>
+    <div class="about-copy reveal">
+      <p class="kicker">Nuestra historia</p>
+      <h2 id="nosotrosTitle">Más de 35 años llevando tradición a tu mesa</h2>
+      <p>Embutidos Ventura nació en 1988 como un pequeño taller familiar dedicado a elaborar embutidos con recetas propias. Desde entonces mantenemos el mismo compromiso: ingredientes seleccionados, procesos cuidadosos y el sabor de siempre.</p>
+      <p>Hoy seguimos siendo un negocio cercano a nuestros clientes: puedes revisar el catálogo aquí y coordinar tu pedido directamente por WhatsApp, de forma rápida y personalizada.</p>
+      <ul class="about-list">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Recetas artesanales</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Atención personalizada</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Pedidos por WhatsApp</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Presentaciones familiares</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="cta-banner reveal">
+      <div>
+        <h2>¿Ya sabes qué llevar?</h2>
+        <p>Arma tu pedido y envíalo directo por WhatsApp. Te confirmamos disponibilidad, precio final y coordinamos la entrega.</p>
+      </div>
+      <a class="btn btn-whatsapp" data-wsp href="#" target="_blank" rel="noopener">
+        {{ICON_WSP}} Chatear por WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section faq" id="faq" aria-labelledby="faqTitle">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="kicker">Antes de pedir</p>
+      <h2 id="faqTitle">Preguntas frecuentes</h2>
+      <p>Lo que más nos consultan sobre envíos, pagos y pedidos.</p>
+    </div>
+    <div class="faq-list">
+{{FAQ}}
+    </div>
+  </div>
+</section>
+
+<section class="section contact" id="contacto" aria-labelledby="contactoTitle">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="kicker">Contáctanos</p>
+      <h2 id="contactoTitle">Estamos para ayudarte</h2>
+      <p>Escríbenos, llámanos o visítanos.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="info-card reveal">
+        <div class="info-row">
+          <span class="ic">{{ICON_WSP_SM}}</span>
+          <span><strong>WhatsApp</strong><a data-wsp href="#" target="_blank" rel="noopener">{{TEL_VISIBLE}}</a></span>
+        </div>
+        <div class="info-row">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+          <span><strong>Teléfono</strong><a href="tel:{{TEL_LINK}}">{{TELEFONO}}</a></span>
+        </div>
+        <div class="info-row">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <span><strong>Dirección</strong><span>{{DIRECCION}}, {{CIUDAD}}</span></span>
+        </div>
+        <div class="info-row">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+          <span><strong>Horario de atención</strong><span>{{HORARIO}}</span></span>
+        </div>
+      </div>
+      <div class="map-card reveal">
+        <div>
+          <span class="pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <h3>Embutidos Ventura</h3>
+          <p>Incrusta aquí tu ubicación de Google Maps cuando tengas la dirección definitiva del local.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="{{IMGBASE}}logo{{IMGEXT}}" alt="" width="46" height="46" loading="lazy">
+          <strong>Embutidos Ventura</strong>
+        </div>
+        <p class="footer-tagline">Embutidos artesanales elaborados con recetas propias desde 1988. Pide por WhatsApp y coordinamos tu entrega.</p>
+        {{REDES}}
+      </div>
+      <div class="footer-col">
+        <h2>Navegación</h2>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#productos">Productos</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#faq">Preguntas frecuentes</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Categorías</h2>
+        <ul>{{FOOTER_CATS}}</ul>
+      </div>
+      <div class="footer-col">
+        <h2>Contacto</h2>
+        <ul>
+          <li><a href="tel:{{TEL_LINK}}">{{TELEFONO}}</a></li>
+          <li>{{DIRECCION}}, {{CIUDAD}}</li>
+          <li>{{HORARIO_CORTO}}</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year">2026</span> Embutidos Ventura. Todos los derechos reservados.</span>
+      <span>Imágenes de producto referenciales.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="fab-stack">
+  <button type="button" class="fab fab-cart" onclick="openCart()" aria-label="Ver mi pedido" aria-haspopup="dialog">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+    <span class="badge" id="fabCartBadge" hidden>0</span>
+  </button>
+  <a class="fab fab-whatsapp" data-wsp href="#" target="_blank" rel="noopener" aria-label="Escribirnos por WhatsApp">
+    {{ICON_WSP}}
+  </a>
+</div>
+
+<p class="sr-only" id="cartLive" role="status" aria-live="polite"></p>
+
+<div class="overlay" id="cartOverlay" data-open="false" onclick="closeCart()"></div>
+<div class="cart-panel" id="cartPanel" data-open="false" role="dialog" aria-modal="true" aria-labelledby="cartTitle" aria-hidden="true" tabindex="-1">
+  <div class="cart-head">
+    <h2 id="cartTitle">Tu pedido</h2>
+    <button type="button" class="close-btn" onclick="closeCart()" aria-label="Cerrar pedido">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-foot">
+    <p class="cart-total-row"><span>Total estimado</span><span id="cartTotal">S/ 0.00</span></p>
+    <a class="btn btn-whatsapp btn-block" id="cartWspBtn" href="#" target="_blank" rel="noopener">
+      {{ICON_WSP_SM}} Enviar pedido por WhatsApp
+    </a>
+    <p class="cart-note">Al confirmar se abrirá WhatsApp con el detalle de tu pedido para coordinar pago y entrega.</p>
+  </div>
+</div>
+
+<div class="pdp-overlay" id="pdpOverlay" data-open="false" onclick="if(event.target===this)closeProductModal()">
+  <div class="pdp-modal" id="pdpModal" role="dialog" aria-modal="true" aria-labelledby="pdpTitle" aria-hidden="true" tabindex="-1">
+    <button type="button" class="close-btn pdp-close" onclick="closeProductModal()" aria-label="Cerrar ficha de producto">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <nav class="pdp-breadcrumb" id="pdpBreadcrumb" aria-label="Ruta de navegación"></nav>
+    <div class="pdp-body" id="pdpBody"></div>
+    <div class="pdp-suggested" id="pdpSuggested"></div>
+  </div>
+</div>
+
+{{SCHEMA}}
+{{JS}}
+</body>
+</html>
